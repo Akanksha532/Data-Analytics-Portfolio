@@ -5,4 +5,4 @@ Welcome to my data analytics portfolio! This repository showcases my end-to-end 
 
 * Programming & Querying: SQL, Python (Pandas, NumPy, Matplotlib, Seaborn)
 * BI & Visualization: Power BI, Excel
-* *Core Competencies: Data Cleaning, ETL / Power Query, Statistical Analysis, Dashboard Design
+* Core Competencies: Data Cleaning, ETL / Power Query, Statistical Analysis, Dashboard Design
