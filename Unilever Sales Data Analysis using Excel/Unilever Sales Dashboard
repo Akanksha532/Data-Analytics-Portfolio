@@ -6,6 +6,7 @@ Mantra Data Labs | Sales Dataset (2022–2024)
 2. Business Objectives
 - Transform raw sales data into meaningful business insights using Excel.
 - Help management make data-driven decisions related to pricing, promotions, inventory, and sales strategy.
+
 3. Dataset Overview
 - Source: Sales_Dataset
 - Period: 2022–2024
@@ -33,6 +34,7 @@ A. Promotion Optimization
 3. Product Visibility: Improve product placement through featured listings, end-cap displays, and homepage banners.
 4. Review Product Fit: Focus promotions on products with higher demand responsiveness.
 5. Test and Learn: Conduct A/B tests to identify the most effective promotional strategies for each SKU.
+
 B. Pricing and Profitability
 6. Reevaluate Pricing Strategy: Conduct competitive benchmarking and explore value-based pricing.
 7. Cost Optimization: Reduce production and distribution costs to improve profit margins.
@@ -41,6 +43,7 @@ B. Pricing and Profitability
 10. SKU Rationalization: Consider replacing consistently underperforming SKUs with higher-margin alternatives.
 
 8. Key Insights and Recommendations
+
 A. Key Business Insights
 - Revenue Growth: Revenue increased approximately 164% between 2022 and 2024, accompanied by unit growth.
 - Category Performance: Yogurt leads with approximately ₹8.23 million in revenue, followed by Milk and ReadyMeal.
@@ -48,35 +51,27 @@ A. Key Business Insights
 - Regional Performance: PL-South leads slightly, while other regions show relatively balanced contributions.
 - Channel Performance: Retail, E-commerce, and Discount contribute nearly equally, with Retail slightly ahead.
 - Promotion Analysis: Promotional transactions show lower overall totals and limited price differences compared with non-promotional transactions. Further analysis is required to establish actual promotional uplift.
+
 B. Strategic Recommendations
+
 1. Category Growth
 - Focus on strengthening Yogurt's leading position by protecting high-performing SKUs.
 - Introduce new flavors and pack sizes, particularly through E-commerce.
+
 2. Promotion Strategy
 - Conduct weekly A/B tests and compare units/day and revenue/day against the same period last year.
 - Prioritize targeted, moderate discounts for hero SKUs instead of unnecessary deep discounting.
+
 3. Channel Strategy
 - Discount: Introduce family and value packs.
 - E-commerce: Focus on premium bundles and new-SKU trials.
 - Retail: Strengthen core multipacks and impulse displays.
+
 4. Operational Improvements
 - Maintain delivery timelines of three days or less, especially during peak periods.
 - Establish minimum stock thresholds for the top 20 SKUs across regions and channels.
 
-9. Final Deliverables
-- Cleaned Excel workbook with Power Query steps and derived columns.
-- Pivot analysis worksheets:
-  - 01_Time
-  - 02_Category
-  - 03_Brand
-  - 04_Region
-  - 05_Channel
-  - 06_Promo
-  - 07_SKU
-- Retail Dashboard containing KPI cards, charts, slicers, and key observations.
-- Short insights presentation or dashboard notes summarizing business findings and recommendations.
-
-10. Project Outcome
+9. Project Outcome
 - Converted raw transactional data into an interactive sales performance dashboard.
 - Identified key revenue drivers, category leaders, regional contributions, and promotional opportunities.
 - Provided actionable recommendations to support sales growth, pricing decisions, inventory planning, and channel optimization.
